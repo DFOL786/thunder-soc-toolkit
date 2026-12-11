@@ -1,0 +1,4 @@
+Syntax compilation: PASS
+Feature method preservation: PASS
+GUI launch test: NOT RUN
+Windows EXE build: NOT RUN
